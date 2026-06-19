@@ -1,0 +1,73 @@
+body {
+            margin: 0;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ff001e; /* Kırmızı header */
+            padding: 20px 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top:0;
+        }
+
+        .logo { font-weight: bold; font-size: 20px; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; }
+
+        
+        .profile{
+            background-color: #24d5cc;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+        }
+
+        .portfolio {
+            background-color: white;
+            color: red;
+            padding: 50px 20px;
+        }
+
+        .images {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .item img {
+            width: 30%;
+            height: auto;
+            }
+
+            input, textarea {
+                width: 50%;
+                padding: 12px;
+                margin: 10px 0;
+                border: none;
+                border-bottom: 1px solid #ccc;
+                outline: none;
+                font-size: 16px;
+            }
+
+            textarea {
+              height: 100px;
+              resize: none;
+            }
+        
+
+        h1 { font-size: 48px; margin: 10px 0; }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .divider { display: flex; align-items: center; justify-content: center; gap: 15px; }
+        .line { width: 50px; height: 2px; background-color: white; }
+        .line_red { width: 50px; height: 2px; background-color: red; }
